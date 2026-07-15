@@ -1,0 +1,84 @@
+DEV001:
+  name: Bootstrap
+  status: Planned
+  version: 1.0
+
+DEV002:
+  name: Cli
+  status: Planned
+  version: 1.0
+
+DEV003:
+  name: Framework
+  status: Planned
+  version: 1.0
+
+DEV004:
+  name: Template Engine
+  status: Planned
+  version: 1.0
+
+DEV005:
+  name: Validator
+  status: Planned
+  version: 1.0
+
+DEV101:
+  name: Parser
+  status: Planned
+  version: 1.0
+
+DEV102:
+  name: Mapping
+  status: Planned
+  version: 1.0
+
+DEV103:
+  name: Normalization
+  status: Planned
+  version: 1.0
+
+DEV104:
+  name: Semantic
+  status: Planned
+  version: 1.0
+
+DEV201:
+  name: Dimensions
+  status: Planned
+  version: 1.0
+
+DEV202:
+  name: Facts
+  status: Planned
+  version: 1.0
+
+DEV203:
+  name: Etl
+  status: Planned
+  version: 1.0
+
+DEV301:
+  name: Dashboard
+  status: Planned
+  version: 1.0
+
+DEV302:
+  name: Components
+  status: Planned
+  version: 1.0
+
+DEV401:
+  name: Copilot
+  status: Planned
+  version: 1.0
+
+DEV402:
+  name: Rag
+  status: Planned
+  version: 1.0
+
+DEV006:
+  name: Registry Engine
+  status: Planned
+  version: 1.0

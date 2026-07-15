@@ -1,0 +1,5 @@
+[project]
+name = "financial-intelligence-platform"
+version = "0.1.0"
+description = "High-performance financial ETL and analytics system"
+requires-python = ">=3.12"

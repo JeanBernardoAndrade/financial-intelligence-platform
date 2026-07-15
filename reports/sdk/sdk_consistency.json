@@ -1,0 +1,352 @@
+{
+    "timestamp": "2026-07-15T16:49:10.227832",
+    "project_root": "C:\\Users\\55149\\copilot-worktrees\\financial-intelligence-platform\\jeanbernardoandrade-symmetrical-succotash",
+    "total_score": 90,
+    "max_score": 100,
+    "verdict": "FULLY CONSISTENT",
+    "categories": [
+        {
+            "name": "Quality Gates",
+            "score": 0,
+            "max_score": 10
+        },
+        {
+            "name": "Foundation SDK",
+            "score": 15,
+            "max_score": 15
+        },
+        {
+            "name": "Financial",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "Warehouse",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "Dashboard",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "AI",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "Framework",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "Kernel",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "Documentation",
+            "score": 5,
+            "max_score": 5
+        },
+        {
+            "name": "Templates",
+            "score": 5,
+            "max_score": 5
+        },
+        {
+            "name": "Tests",
+            "score": 5,
+            "max_score": 5
+        }
+    ],
+    "issues": [
+        {
+            "severity": "Informational",
+            "category": "Quality Gates",
+            "description": "Missing quality_manifest.yaml",
+            "impact": "Manifest does not exist yet",
+            "recommendation": "Create manifest when features are added"
+        },
+        {
+            "severity": "Informational",
+            "category": "Foundation SDK",
+            "description": "Missing foundation_manifest.yaml",
+            "impact": "Manifest does not exist yet",
+            "recommendation": "Create manifest when features are added"
+        },
+        {
+            "severity": "Informational",
+            "category": "Financial",
+            "description": "Missing financial_manifest.yaml",
+            "impact": "Manifest does not exist yet",
+            "recommendation": "Create manifest when features are added"
+        },
+        {
+            "severity": "Informational",
+            "category": "Warehouse",
+            "description": "Missing warehouse_manifest.yaml",
+            "impact": "Manifest does not exist yet",
+            "recommendation": "Create manifest when features are added"
+        },
+        {
+            "severity": "Informational",
+            "category": "Dashboard",
+            "description": "Missing dashboard_manifest.yaml",
+            "impact": "Manifest does not exist yet",
+            "recommendation": "Create manifest when features are added"
+        },
+        {
+            "severity": "Informational",
+            "category": "AI",
+            "description": "Missing ai_manifest.yaml",
+            "impact": "Manifest does not exist yet",
+            "recommendation": "Create manifest when features are added"
+        },
+        {
+            "severity": "Medium",
+            "category": "Quality Gates",
+            "description": "Registry Mismatch: DEV000",
+            "impact": "Missing metadata tracking",
+            "recommendation": "Add to registry.yaml"
+        },
+        {
+            "severity": "Medium",
+            "category": "Quality Gates",
+            "description": "Registry Mismatch: DEV000C",
+            "impact": "Missing metadata tracking",
+            "recommendation": "Add to registry.yaml"
+        },
+        {
+            "severity": "Medium",
+            "category": "Quality Gates",
+            "description": "Registry Mismatch: DEV000D",
+            "impact": "Missing metadata tracking",
+            "recommendation": "Add to registry.yaml"
+        }
+    ],
+    "generator_matrix": [
+        {
+            "dev_id": "DEV000",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": false,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "N/A",
+            "category": "Quality Gates",
+            "status": "FAIL"
+        },
+        {
+            "dev_id": "DEV000C",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": false,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "N/A",
+            "category": "Quality Gates",
+            "status": "FAIL"
+        },
+        {
+            "dev_id": "DEV000D",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": false,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "N/A",
+            "category": "Quality Gates",
+            "status": "FAIL"
+        },
+        {
+            "dev_id": "DEV001",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV002",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV003",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV004",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV005",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV006",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV101",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV102",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV103",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV104",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV201",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV202",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV203",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV301",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV302",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV401",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        },
+        {
+            "dev_id": "DEV402",
+            "fs_exists": true,
+            "manifest_exists": false,
+            "registry_exists": true,
+            "readme_exists": false,
+            "tests_exists": false,
+            "version": "1.0",
+            "category": "Foundation SDK",
+            "status": "PASS"
+        }
+    ],
+    "execution_time": 0.03692507743835449
+}

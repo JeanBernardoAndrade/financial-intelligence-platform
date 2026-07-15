@@ -1,0 +1,155 @@
+{
+    "timestamp": "2026-07-15T16:34:03.276570",
+    "project_root": "C:\\Users\\55149\\copilot-worktrees\\financial-intelligence-platform\\jeanbernardoandrade-symmetrical-succotash",
+    "total_score": 98,
+    "max_score": 100,
+    "verdict": "READY",
+    "categories": [
+        {
+            "name": "Architecture",
+            "score": 20,
+            "max_score": 20
+        },
+        {
+            "name": "Framework",
+            "score": 20,
+            "max_score": 20
+        },
+        {
+            "name": "Documentation",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "Templates",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "Generators",
+            "score": 8,
+            "max_score": 10
+        },
+        {
+            "name": "Kernel",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "Configuration",
+            "score": 10,
+            "max_score": 10
+        },
+        {
+            "name": "Tests",
+            "score": 10,
+            "max_score": 10
+        }
+    ],
+    "issues": [
+        {
+            "severity": "Medium",
+            "category": "Generators",
+            "description": "Orphan Generator: DEV0004",
+            "recommendation": "Register it in manifest and registry."
+        },
+        {
+            "severity": "Medium",
+            "category": "Generators",
+            "description": "Orphan Generator: DEV000",
+            "recommendation": "Register it in manifest and registry."
+        },
+        {
+            "severity": "Information",
+            "category": "Code Quality",
+            "description": "Planned empty directory: docker",
+            "recommendation": "Ready for future modules."
+        },
+        {
+            "severity": "Information",
+            "category": "Code Quality",
+            "description": "Planned empty directory: scripts",
+            "recommendation": "Ready for future modules."
+        },
+        {
+            "severity": "Information",
+            "category": "Code Quality",
+            "description": "Planned empty directory: .github/ISSUE_TEMPLATE",
+            "recommendation": "Ready for future modules."
+        },
+        {
+            "severity": "Information",
+            "category": "Code Quality",
+            "description": "Planned empty directory: .github/workflows",
+            "recommendation": "Ready for future modules."
+        },
+        {
+            "severity": "Information",
+            "category": "Code Quality",
+            "description": "Planned empty directory: docs/adr",
+            "recommendation": "Ready for future modules."
+        },
+        {
+            "severity": "Information",
+            "category": "Code Quality",
+            "description": "Planned empty directory: docs/api",
+            "recommendation": "Ready for future modules."
+        },
+        {
+            "severity": "Information",
+            "category": "Code Quality",
+            "description": "Planned empty directory: docs/bootstrap",
+            "recommendation": "Ready for future modules."
+        },
+        {
+            "severity": "Information",
+            "category": "Code Quality",
+            "description": "Planned empty directory: docs/product",
+            "recommendation": "Ready for future modules."
+        },
+        {
+            "severity": "Information",
+            "category": "Code Quality",
+            "description": "Planned empty directory: docs/user-guide",
+            "recommendation": "Ready for future modules."
+        }
+    ],
+    "metrics": {
+        "manifest_status": "Valid",
+        "registry_status": "Valid",
+        "doc_coverage": 100.0,
+        "arch_coverage": 100.0,
+        "project_completeness": 98.0,
+        "generators": {
+            "detected": [
+                "DEV103",
+                "DEV003",
+                "DEV202",
+                "DEV000",
+                "DEV102",
+                "DEV203",
+                "DEV001",
+                "DEV005",
+                "DEV302",
+                "DEV402",
+                "DEV201",
+                "DEV002",
+                "DEV301",
+                "DEV401",
+                "DEV0004",
+                "DEV104",
+                "DEV004",
+                "DEV006",
+                "DEV101"
+            ],
+            "missing": [],
+            "orphan": [
+                "DEV0004",
+                "DEV000"
+            ],
+            "manifest_mismatch": [],
+            "registry_mismatch": []
+        }
+    },
+    "execution_time": 0.07301568984985352
+}
