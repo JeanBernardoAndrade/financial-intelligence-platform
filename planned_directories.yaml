@@ -1,0 +1,12 @@
+# Planned Directories Allow-List
+        # Directories listed here will not trigger "Empty Directory" warnings during audits.
+        planned_directories:
+          - src
+          - docs
+          - tests
+          - tools
+          - docker
+          - scripts
+          - .github
+          - automation
+          - reports

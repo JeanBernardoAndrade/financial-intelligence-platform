@@ -1,0 +1,4 @@
+2026-07-15 16:29:20,714 [WARNING] [Medium] Generators: Generator DEV006 not found
+2026-07-15 16:29:20,716 [WARNING] [Medium] Documentation: Missing document: Architecture Docs
+2026-07-15 16:29:20,716 [WARNING] [Medium] Documentation: Missing document: Roadmap
+2026-07-15 16:29:20,831 [WARNING] [Low] Code Quality: Found 10 empty directories.

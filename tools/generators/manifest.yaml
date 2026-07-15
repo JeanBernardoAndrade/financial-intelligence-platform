@@ -1,0 +1,28 @@
+version: 1.0
+
+foundation:
+  - DEV001
+  - DEV002
+  - DEV003
+  - DEV004
+  - DEV005
+
+  - DEV006
+financial:
+  - DEV101
+  - DEV102
+  - DEV103
+  - DEV104
+
+warehouse:
+  - DEV201
+  - DEV202
+  - DEV203
+
+dashboard:
+  - DEV301
+  - DEV302
+
+ai:
+  - DEV401
+  - DEV402
